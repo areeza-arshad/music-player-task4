@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player - Task 4</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+    <div class="container">
+        <div class="musicContainer">
+
+            <div class="music-player">
+                <i class="fa-solid fa-music"  onclick="openPlayer()"></i>
+                <ul id="playList" class="playlist">
+                    <div class="close-icon" onclick="closePlayer()"><i class="fa-solid fa-xmark"></i></div>
+                </ul>
+            </div>
+
+            <div class="content">
+                <div class="songImg"></div>
+                <div class="name">Name</div>
+                <div class="artist">Artist</div>
+            </div>
+
+            <div class="sliders">
+                <div class="currentTime">00:00</div>
+                <input type="range" value="0" min="1" max="100" class="control" onchange="seekControl()">
+                <div class="totalDuration">00:00</div>
+            </div>
+
+            <div class="sliders">
+                <i class="fa-solid fa-volume-low"></i>
+                <input type="range" value="99" min="1" max="100" class="volumeChanger" onchange="setVolume()">
+                <i class="fa-solid fa-volume-high"></i>
+            </div>
+
+            <div class="buttons">
+                <div class="randomSong" onclick="randomMusic()">
+                    <i class="fa-solid fa-shuffle"></i>
+                </div>
+                <div class="prevSong" onclick="prevMusic()">
+                    <i class="fa-solid fa-backward"></i>
+                </div>
+                <div class="playpauseSong" onclick="playpauseMusic()">
+                    <i class="fa-solid fa-play"></i>
+                </div>
+                <div class="nextSong" onclick="nextMusic()">
+                    <i class="fa-solid fa-forward"></i>
+                </div>
+                <div class="repeat" onclick="repeatMusic()">
+                    <i class="fa-solid fa-repeat"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
